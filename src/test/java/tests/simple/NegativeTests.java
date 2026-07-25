@@ -13,26 +13,16 @@ public class NegativeTests {
 
     @Test
     void someTest1() {
-        assertTrue(false);
+        assertTrue(5<3);
     }
 
     @Test
     void someTest2() {
-        assertTrue(false);
+        assertTrue(2==3);
     }
 
     @Test
     void someTest3() {
-        assertTrue(false);
+        assertTrue(10>15);
     }
-
-    @Test
-    void someTest4() {
-        assertTrue(false);
     }
-
-    @Test
-    void someTest5() {
-        assertTrue(false);
-    }
-}

@@ -2,37 +2,28 @@ package tests.simple;
 
 import org.junit.jupiter.api.Test;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class PositiveTests {
 
     @Test
     void someTest() {
-        assertTrue(true);
+        assertTrue(5==5);
     }
 
     @Test
     void someTest1() {
-        assertTrue(true);
+        assertTrue(150>100);
     }
 
     @Test
     void someTest2() {
-        assertTrue(true);
+        assertTrue(10+1 ==11);
     }
 
     @Test
     void someTest3() {
-        assertTrue(true);
+        assertEquals(4,2+2);
     }
-
-    @Test
-    void someTest4() {
-        assertTrue(true);
     }
-
-    @Test
-    void someTest5() {
-        assertTrue(true);
-    }
-}
